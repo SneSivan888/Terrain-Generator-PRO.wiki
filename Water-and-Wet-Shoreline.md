@@ -2,7 +2,7 @@ Use **Water Level** to place the water surface, **Custom Material Beach** to dec
 
 ## Add a damp bank
 
-1. Select the terrain and choose **Islands** in **Styles & Presets** for a quick test. If you have already built a scene, keep its current preset.
+1. Select your terrain. All eight presets and heightmap landscapes support wet banks. For an older scene, save a copy and click **Water → Upgrade Terrain for Wet Shoreline** if it appears. Keep your current preset.
 2. Open **Water**, enable **Show Water** and set **Water Level** so part of the terrain is above the surface and part is below it.
 3. Switch to **Material Preview** or **Rendered** shading. Look across the beach at a low angle so reflections are easy to see.
 4. Expand **Water → Wet Shoreline** and check **Enable Wet Shoreline**. If **Prepare Wet Material** appears, click it to add the effect to a copy of the active material.
@@ -19,7 +19,7 @@ Use **Water Level** to place the water surface, **Custom Material Beach** to dec
 
 ## Tune the effect
 
-The feature starts disabled. These are the initial values in version 2.31.7.
+The feature starts disabled. These are the initial values in version 2.31.8.
 
 | Control | Default | What to look for |
 | --- | ---: | --- |

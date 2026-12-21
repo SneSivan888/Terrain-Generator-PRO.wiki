@@ -1,6 +1,6 @@
 # Terrain Generator PRO
 
-**Blender 5.3 · Add-on 2.31.7**
+**Blender 5.3 · Add-on 2.31.8**
 
 [Download the extension](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/latest) · [Release history](https://github.com/SneSivan888/Terrain-Generator-PRO/releases) · [Project](https://github.com/SneSivan888/Terrain-Generator-PRO)
 

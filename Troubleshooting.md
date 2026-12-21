@@ -6,6 +6,8 @@
 
 **My older terrain has no Wet Shoreline or Dune Field.** Save a backup and click **Upgrade Terrain**. Reopen the Water panel. If the active material needs support for wetness, click **Prepare Wet Material**.
 
+**Upgrade fails with `Missing Geometry Nodes input: Use Dune Field`.** Install [version 2.31.8 or later](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/latest). Open a copy of the scene, select the existing terrain and choose **Water → Upgrade Terrain for Wet Shoreline**. Keep the current preset. Enable **Show Water** and **Wet Shoreline → Enable Wet Shoreline**, then click **Prepare Wet Material** if prompted.
+
 ## Shape and water
 
 **Changing the seed does nothing.** Check **Heightmap Generator → Replace base elevation**. At full influence the map supplies the base elevation. Temporarily lower **Map influence** to inspect the procedural shape. In Dune Field use the seed in the dune panel.

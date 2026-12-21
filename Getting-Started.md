@@ -2,7 +2,7 @@ Install **Terrain Styles Generator Pro** in Blender 5.3 and create a small islan
 
 ## Install from a release
 
-1. Open [GitHub Releases](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/latest) and expand **Assets**. Choose the file named `Terrain_Styles_*_EN.zip`. For [version 2.31.7](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/tag/v2.31.7), choose `Terrain_Styles_2.31.7_EN.zip`. Leave it zipped.
+1. Open [GitHub Releases](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/latest) and expand **Assets**. Choose the file named `Terrain_Styles_*_EN.zip`. For [version 2.31.8](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/tag/v2.31.8), choose `Terrain_Styles_2.31.8_EN.zip`. Leave it zipped.
 2. In Blender, open **Edit → Preferences → Add-ons**. Open the menu in the upper right and select **Install from Disk**.
 3. Select the ZIP, finish installation and check that **Terrain Styles Generator Pro** is enabled.
 
