@@ -2,7 +2,7 @@
 
 **First landscape**
 
-- [Installation and first scene](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Getting-Started)
+- [Installation and updates](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Getting-Started)
 - [Terrain presets](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Terrain-Presets)
 - [Dune Field](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Dune-Field)
 

@@ -1,5 +1,7 @@
 ## Installation and controls
 
+**I cannot see an Update button.** Open **Get Extensions** and choose **Refresh Remote**. Compare your installed version with the [latest release](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/latest). If you installed a ZIP manually, [switch to the remote repository](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Getting-Started#install-and-update-in-blender) once to receive updates.
+
 **Blender rejects the ZIP.** Download the `Terrain_Styles_*_EN.zip` asset from [Releases](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/latest). Leave it zipped and use **Install from Disk** in Blender 5.3. The extension appears as **Terrain Styles Generator Pro**.
 
 **I can only see Generate Terrain.** Select an existing generator in Object Mode. If the panel says **Back to Terrain**, you are editing a curve, paint guide or scatter object. Use that button to return. For a converted mesh, choose **Back to Generator**.

@@ -2,7 +2,7 @@
 
 **Blender 5.3 · Add-on 2.31.8**
 
-[Download the extension](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/latest) · [Release history](https://github.com/SneSivan888/Terrain-Generator-PRO/releases) · [Project](https://github.com/SneSivan888/Terrain-Generator-PRO)
+[Install and update in Blender](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Getting-Started#install-and-update-in-blender) · [Download ZIP from Releases](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/latest) · [Release history](https://github.com/SneSivan888/Terrain-Generator-PRO/releases) · [Project](https://github.com/SneSivan888/Terrain-Generator-PRO)
 
 ![A turquoise river winds through rocky islands and sandy banks.](https://raw.githubusercontent.com/SneSivan888/Terrain-Generator-PRO/main/images/terrain3.png)
 
