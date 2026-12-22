@@ -8,6 +8,7 @@
 
 **Build a scene**
 
+- [Terrain Layers](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Terrain-Layers)
 - [Heightmaps and erosion](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Heightmaps-and-Erosion)
 - [Water and Wet Shoreline](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Water-and-Wet-Shoreline)
 - [Materials and presets](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Materials-and-Presets)

@@ -1,6 +1,6 @@
 # Terrain Generator PRO
 
-**Blender 5.3 · Add-on 2.31.8**
+**Blender 5.3 · Add-on 2.32.1**
 
 [Install and update in Blender](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Getting-Started#install-and-update-in-blender) · [Download ZIP from Releases](https://github.com/SneSivan888/Terrain-Generator-PRO/releases/latest) · [Release history](https://github.com/SneSivan888/Terrain-Generator-PRO/releases) · [Project](https://github.com/SneSivan888/Terrain-Generator-PRO)
 
@@ -17,6 +17,7 @@ Build a landscape in Blender, then change its shape, water level and surface mat
 | I want to… | Guide |
 | --- | --- |
 | Pick a landscape and shape its silhouette | [Terrain presets and shape](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Terrain-Presets) |
+| Move a plateau or carve a lake basin | [Terrain Layers](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Terrain-Layers) |
 | Create wind-shaped sand ridges and ripples | [Dune Field](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Dune-Field) |
 | Draw a river valley or import an elevation map | [Heightmaps and erosion](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Heightmaps-and-Erosion) |
 | Give the waterline a soft, damp edge | [Water and Wet Shoreline](https://github.com/SneSivan888/Terrain-Generator-PRO/wiki/Water-and-Wet-Shoreline) |
